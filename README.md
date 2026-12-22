@@ -18,3 +18,7 @@ Submit reproducible issues and tested pull requests. Never include client data o
 
 ## License
 See LICENSE.
+
+## Browser preview
+
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and open http://127.0.0.1:8000. Supports nine types, including FAQPage, BreadcrumbList, Event and Course. Basic validation does not establish rich-result eligibility.
